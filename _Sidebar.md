@@ -1,1 +1,3 @@
-# Main pages
+## Main pages
+* [[Installation]]
+* [[FAQ]]
