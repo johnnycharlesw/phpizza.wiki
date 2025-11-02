@@ -4,6 +4,9 @@ A skin is a package of layout markup that defines to PHPizza how your site shoul
 # How to make a PHPizza skin
 Follow these instructions, swapping "skinname" for the name of your skin
 1. Create a new GitHub repo called "phpizza-skins-skinname"
+```bash
+gh repo create phpizza-skins-skinname
+```
 2. Submodule it into /skins/skinname via Git:
 ```bash
 git submodule add https://github.com/yourusername/phpizza-skins-skinname skins/skinname
