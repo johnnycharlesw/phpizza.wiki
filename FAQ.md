@@ -10,4 +10,6 @@
 * How do I insert dynamic content?
   * You register a special page.
      * And how do I do that?
-        * [Fork the test extension and change the special page content](https://github.com/johnnycharlesw/phpizza-extensions-PHPizzaCMSTestExtension/fork) 
+        * [Fork the test extension and change the special page content](https://github.com/johnnycharlesw/phpizza-extensions-PHPizzaCMSTestExtension/fork)
+* How do I change the look of my website?
+  * You do so by making a skin. See the [[Skinning guide]] for more details.
