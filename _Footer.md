@@ -1,0 +1,1 @@
+All content on this wiki is licensed under the [GNU Free Documentation License, version 1.3](http://gnu.org/licenses/fdl.md)
