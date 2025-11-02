@@ -10,4 +10,4 @@
 * How do I insert dynamic content?
   * You register a special page.
      * And how do I do that?
-        * [Fork the test extension and change the special page content](https://github.com/johnnycharlesw/PHPizzaCMSTestExtension/fork) 
+        * [Fork the test extension and change the special page content](https://github.com/johnnycharlesw/phpizza-extensions-PHPizzaCMSTestExtension/fork) 
