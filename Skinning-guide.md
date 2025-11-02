@@ -1,3 +1,6 @@
+# What is a skin?
+A skin is a package of layout markup that defines to PHPizza how your site should look and feel.
+
 # How to make a PHPizza skin
 Follow these instructions, swapping "skinname" for the name of your skin
 1. Create a new GitHub repo called "phpizza-skins-skinname"
