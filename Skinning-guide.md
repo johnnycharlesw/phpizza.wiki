@@ -19,3 +19,6 @@ cp -r skins/PHPizza/* skins/skinname/
 ```bash
 codium skins/skinname
 ```
+
+## What is SCSS?
+SCSS is a preprocessor language over CSS which allows for scripting. Always remember, when writing SCSS, DRY (Don't Repeat Yourself).
