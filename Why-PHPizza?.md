@@ -28,7 +28,7 @@ From that small annoyance, a tiny experiment — *“the PHP page that adjusts b
 
 #### Even for developers
 - Bad news: Hackers **love** to target sites with SQL injection
-- Good news: PHPizza's `Database` class handles parameter sanitization **so you do not need to worry about that.**
+- Good news: PHPizza's `Database` class binds parameters so PHP handles parameter sanitization **so you do not need to worry about that.**
 
 ### 👤 Always-active user context
 
