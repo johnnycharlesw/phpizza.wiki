@@ -26,6 +26,10 @@ From that small annoyance, a tiny experiment — *“the PHP page that adjusts b
 * Passwords are always hashed using the `password_hash` function, and PHP handles selecting the actual algorithm.
 * Only the columns of the database that are actually needed are used.
 
+#### Even for developers
+- Bad news: Hackers **love** to target sites with SQL injection
+- Good news: PHPizza's `Database` class handles parameter sanitization **so you do not need to worry about that.**
+
 ### 👤 Always-active user context
 
 * Every request has an active user context — authenticated or **Guest session**
