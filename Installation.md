@@ -7,3 +7,6 @@ As of now, the installer is work in progress, so here is how to manually install
 4. Run `maintenance/init_db.php` to initialize the database
 5. Point the Apache2 vhost `phpizza.localhost` to the folder you cloned PHPizza into.
 6. [Click here to visit your website before publishing it](http://phpizza.localhost)
+7. If installation was successful, don't forget to:
+* Star the project
+* Share the repo link
