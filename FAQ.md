@@ -13,3 +13,5 @@
         * [Fork the test extension and change the special page content](https://github.com/johnnycharlesw/phpizza-extensions-PHPizzaCMSTestExtension/fork)
 * How do I change the look of my website?
   * You do so by making a skin. See the [[Skinning guide]] for more details.
+* What slice of pizza is the logo modeled after?
+  * The logo is supposed to be modeled after a slice from [Gusto's](https://www.gustospizzamenu.com/), but apparently that was unclear to some users. It really is yummy in my opinion. Not sponsored or anything, just saying.
