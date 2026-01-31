@@ -36,6 +36,12 @@ From that small annoyance, a tiny experiment — *“the PHP page that adjusts b
 * Simplifies permissions, personalization, and account handling
 * Guest sessions store temporary data and can seamlessly be transitioned to full accounts via the `CreateAccount` special page
 
+### 🧩 Framework versatility
+
+* Want an API and web-based control panel for your robot you're building for [Ravena Innovation Station's classes](https://www.ravenainnovationstation.org/)? You can do that, as long as you open source the extension BEFORE THE COMPETITION!
+* Want to just have a website where you sell merch as a YouTube creator? Check for anything that might get you demonetized, but if there is nothing that will, sure!
+* Want to make a website for your dog? Ok, as long as you make it clear the dog does not actually maintain it.
+
 ### 🧩 Readable & developer-friendly code
 
 * Intuitive method names (`User::can_I_do(...)`)
