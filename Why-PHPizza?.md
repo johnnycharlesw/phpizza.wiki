@@ -41,7 +41,9 @@ From that small annoyance, a tiny experiment — *“the PHP page that adjusts b
 * Want an API and web-based control panel for your robot you're building for [Ravena Innovation Station's classes](https://www.ravenainnovationstation.org/)? You can do that, as long as you open source the extension BEFORE THE COMPETITION!
   * We'll even let you set the team mascot chameleon as the site logo and build your own skin.
 * Want to just have a website where you sell merch as a YouTube creator? Check for anything that might get you demonetized, but if there is nothing that will, sure! Also, make sure to remind kids that not all parents will let them go online if on YouTube Kids.
+   * But remember, [**don't upload tax videos to YouTube Kids** like Sambucha did!](https://www.youtube.com/watch?v=DBzr5B2ybhE)
 * Want to make a dog blog? Ok, as long as you make it clear the dog does not actually maintain it.
+   * You don't want an angry Zero being like "grrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr" at you for not clarifying that.
 
 ### 🧩 Readable & developer-friendly code
 
