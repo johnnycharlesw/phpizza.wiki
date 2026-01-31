@@ -15,3 +15,5 @@
   * You do so by making a skin. See the [[Skinning guide]] for more details.
 * What slice of pizza is the logo modeled after?
   * The logo is supposed to be modeled after a slice from [Gusto's](https://www.gustospizzamenu.com/), but apparently that was unclear to some users. It really is yummy in my opinion. Not sponsored or anything, just saying.
+* Will you charge me for email? (Please, don't do so like WiX did)
+  * Don't worry, we won't do that. Checking your emails on a potato? Weird, but if that potato can somehow run a relatively recent Thunderbird build then maybe.
