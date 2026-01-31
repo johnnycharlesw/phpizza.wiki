@@ -39,8 +39,9 @@ From that small annoyance, a tiny experiment — *“the PHP page that adjusts b
 ### 🧩 Framework versatility
 
 * Want an API and web-based control panel for your robot you're building for [Ravena Innovation Station's classes](https://www.ravenainnovationstation.org/)? You can do that, as long as you open source the extension BEFORE THE COMPETITION!
-* Want to just have a website where you sell merch as a YouTube creator? Check for anything that might get you demonetized, but if there is nothing that will, sure!
-* Want to make a website for your dog? Ok, as long as you make it clear the dog does not actually maintain it.
+ * We'll even let you set the team mascot chameleon as the site logo and build your own skin.
+* Want to just have a website where you sell merch as a YouTube creator? Check for anything that might get you demonetized, but if there is nothing that will, sure! Also, make sure to remind kids that not all parents will let them go online if on YouTube Kids.
+* Want to make a dog blog? Ok, as long as you make it clear the dog does not actually maintain it.
 
 ### 🧩 Readable & developer-friendly code
 
@@ -51,7 +52,6 @@ From that small annoyance, a tiny experiment — *“the PHP page that adjusts b
 ### 🗣 Conversational-style method naming
 
 * PHP objects representing living things use **conversational names**
-
   * Example: `$dog->isHungry()`, `$person->wantsCoffee()`, `User::can_I_do(string $action)`
 * Makes code **intuitive and self-documenting**, readable almost like natural language
 
