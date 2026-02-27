@@ -18,3 +18,5 @@
   * The logo is supposed to be modeled after a slice from [Gusto's](https://www.gustospizzamenu.com/), but apparently that was unclear to some users. It really is yummy in my opinion. Not sponsored or anything, just saying.
 * Will you charge me for email? (Please, don't do so like WiX did)
   * Don't worry, we won't do that. Checking your emails on a potato? Weird, but if that potato can somehow run a relatively recent Thunderbird build then maybe.
+* Will you charge me for domains?
+  * While PHPizza proxies the Gandi.net domain registrar, it does not pass the money through a business account. This is also what that "Gandi.net API Keychain" was.
