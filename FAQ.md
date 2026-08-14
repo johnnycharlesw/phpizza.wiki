@@ -2,7 +2,7 @@
 * Is PHPizza free?
   * PHPizza itself is FOSS (Free and Open Source Software), but I do not provide a hosted SaaS version, so you are going to need either of these to host it:
      1. Custom infrastructure
-     2. A cloud provider partnership
+     2. A literal lamp ([If your country is like China](https://github.com/cirosantilli/china-dictatorship))
      3. Or maybe just a old phone (lol, jk, btw, don't rlly run it on ur phone unless ur dev-ing. itl expose ol contacts and if 🔋 runs out ur site goes 👇)
 * What is the difference between Oracle MySQL and Facebook MySQL
   * They have a lot of differences, but here are some key differences:
